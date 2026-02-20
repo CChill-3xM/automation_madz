@@ -1,0 +1,14 @@
+{
+    "app_name": "Automation Suite",
+    "version": "1.0.0",
+    "debug": true,
+    "settings": {
+        "timeout": 30,
+        "retry_attempts": 3
+    },
+    "test_site": {
+        "url": "https://www.qaplayground.com/",
+        "username": "admin",
+        "password": "admin123"
+    }
+}

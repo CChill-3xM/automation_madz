@@ -1,0 +1,12 @@
+STEPS:
+1. Navigate to the test site URL
+2. Click on the Explor More button to navigate to the practice page with title "Ready to be a Pro Enginner?"
+3. On the practice page, click on the ink with text 'Page Object Model' to navigate to the bank page
+4. On the SecureBank Demo login screen, enter the username
+5. On the SecureBank Demo login screen, enter the password
+6. Click on the Login button
+7. Verify that the Total Balance displays #7,500.00
+8. Click on the Logout button at the top right
+9. On the 'Are you sure you want to logout? dialog, click on the OK button
+10. Close the browser session
+

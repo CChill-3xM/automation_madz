@@ -1,0 +1,13 @@
+{
+    "name": "automation/madz",
+    "description": "A simple PHP automation suite",
+    "type": "project",
+    "require": {
+        "facebook/webdriver": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Automation\\": "src/"
+        }
+    }
+}
